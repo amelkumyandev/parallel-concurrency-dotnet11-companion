@@ -1,2 +1,0 @@
-Writing dump with heap to <capture-root>\canonical\scheduler-blocking\ready.dmp
-Complete

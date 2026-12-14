@@ -1,2 +1,0 @@
-READY pid=14364 mode=pool-blocking handler reaches Task.Wait with its completion callback queued
-Blocking wait ended, then queued completion ran.

@@ -1,3 +1,0 @@
-Await returned the lane, the child ran, and the parent resumed on the lane.
-READY pid=10876 mode=scheduler-await the operation completed and its result checks passed
-Unrelated ThreadPool probe callbacks completed: 28

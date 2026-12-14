@@ -1,4 +1,0 @@
-ATTACH pid=39332 mode=collection-blocking
-READY pid=39332 mode=collection-blocking producer holds the gate while adding to a full collection; consumer needs that gate
-TryAdd left the capacity wait, the producer released the gate, and the consumer freed the slot.
-Unrelated ThreadPool probe callbacks completed: 3

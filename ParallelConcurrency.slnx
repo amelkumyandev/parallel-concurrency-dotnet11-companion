@@ -1,0 +1,52 @@
+<Solution>
+  <Folder Name="/01 Chapter labs/">
+    <Project Path="src/chapters/advanced-labs/AdvancedLabs.csproj" />
+    <Project Path="src/chapters/depth-labs/DepthLabs.csproj" />
+    <Project Path="src/chapters/ch01-execution-and-coordination/TelemetryTimeline.csproj" />
+    <Project Path="src/chapters/core-concurrency-examples/ConcurrencyExamples.csproj" />
+    <Project Path="src/chapters/protocol-labs/ProtocolLabs.csproj" />
+    <Project Path="src/chapters/boundaries/Boundaries.csproj" />
+  </Folder>
+  <Folder Name="/02 Runtime and synchronization/">
+    <Project Path="src/chapters/core-depth/CoreDepth.csproj" />
+    <Project Path="src/chapters/memory-and-locks/MemoryAndLocks.csproj" />
+    <Project Path="src/chapters/reference-depth/ReferenceDepth.csproj" />
+    <Project Path="src/chapters/runtime-internals/RuntimeInternals.csproj" />
+    <Project Path="src/chapters/runtime-trace-reader/RuntimeTraceReader.csproj" />
+    <Project Path="src/chapters/process-internals/ProcessInternals.csproj" />
+  </Folder>
+  <Folder Name="/03 Scheduling and hardware/">
+    <Project Path="src/chapters/native-labs/scheduler/SchedulerWorker.csproj" />
+    <Project Path="src/chapters/native-labs/windows-scheduler/WindowsScheduler.csproj" />
+    <Project Path="src/chapters/native-labs/thread-priority/windows/WindowsPriority.csproj" />
+  </Folder>
+  <Folder Name="/04 Benchmarks and SDK comparisons/">
+    <Project Path="src/chapters/handoff-benchmark/HandoffBenchmark.csproj" />
+    <Project Path="src/chapters/advanced-labs/matrix/UpgradeMatrix.csproj" />
+    <Project Path="src/chapters/memory-safety-probe/MemorySafetyProbe.csproj" />
+    <Project Path="src/chapters/release-probes/ReleaseProbes.csproj" />
+  </Folder>
+  <Folder Name="/05 Capstone projects/">
+    <Project Path="src/projects/telemetry/Telemetry.csproj" />
+    <Project Path="src/projects/snapshots-and-orchestration/SnapshotsAndOrchestration.csproj" />
+    <Project Path="src/projects/analytics-and-inference/AnalyticsAndInference.csproj" />
+  </Folder>
+  <Folder Name="/06 Lab tools/">
+    <File Path="src/chapters/advanced-labs/formal/Admission.tla" />
+    <File Path="src/chapters/advanced-labs/formal/Broken.cfg" />
+    <File Path="src/chapters/advanced-labs/formal/Good.cfg" />
+    <File Path="src/chapters/advanced-labs/matrix/Run-Matrix.ps1" />
+    <File Path="src/chapters/advanced-labs/plot_measured_blocks.py" />
+    <File Path="src/chapters/native-labs/capture-scheduler.sh" />
+    <File Path="src/chapters/native-labs/numa-placement.c" />
+    <File Path="src/chapters/native-labs/read-scheduler-trace.py" />
+    <File Path="src/chapters/native-labs/run-numa-guest.sh" />
+    <File Path="src/chapters/native-labs/thread-priority/capture-priority-linux.sh" />
+    <File Path="src/chapters/native-labs/thread-priority/priority-linux.c" />
+    <File Path="src/chapters/native-labs/thread-priority/read-priority-trace.py" />
+    <File Path="src/chapters/native-labs/windows-etw/Get-Sample.ps1" />
+    <File Path="src/chapters/native-labs/windows-etw/verify-processed-row.cs" />
+    <File Path="src/chapters/runtime-internals/Capture-Diagnostics.ps1" />
+    <File Path="src/projects/telemetry/Check-Capacity.ps1" />
+  </Folder>
+</Solution>

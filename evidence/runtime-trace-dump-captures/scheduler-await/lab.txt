@@ -1,4 +1,0 @@
-ATTACH pid=35080 mode=scheduler-await
-Await returned the lane, the child ran, and the parent resumed on the lane.
-READY pid=35080 mode=scheduler-await the operation completed and its result checks passed
-Unrelated ThreadPool probe callbacks completed: 3

@@ -1,5 +1,0 @@
-slots sinks rejected on-time late last-tick
-    2     1        6       2    0         2
-    4     1        4       3    1         4
-    8     1        0       3    5         8
-    8     2        0       6    2         4

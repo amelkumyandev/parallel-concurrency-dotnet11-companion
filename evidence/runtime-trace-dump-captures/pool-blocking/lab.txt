@@ -1,3 +1,0 @@
-ATTACH pid=2768 mode=pool-blocking
-READY pid=2768 mode=pool-blocking handler reaches Task.Wait with its completion callback queued
-Blocking wait ended, then queued completion ran.

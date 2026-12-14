@@ -1,5 +1,0 @@
-ready A/B=True/True | committed A/B=True/False
-Wait | write=False | read=1,2 | drop=[]
-DropNewest | write=True | read=1,3 | drop=[2]
-DropOldest | write=True | read=2,3 | drop=[1]
-DropWrite | write=True | read=1,2 | drop=[3]

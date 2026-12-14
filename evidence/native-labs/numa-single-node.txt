@@ -1,3 +1,0 @@
-Online node list: 0
-SKIP: need two allowed memory nodes, each with an allowed CPU.
-Observed exit status: 77

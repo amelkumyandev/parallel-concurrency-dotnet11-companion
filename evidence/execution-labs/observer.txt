@@ -1,2 +1,0 @@
-observer canceled | owner pending
-observer still canceled | owner observed IOException

@@ -1,4 +1,0 @@
-Microsoft Windows 10.0.26300 | X64 | .NET 11.0.1
-profile,offered,accepted,rejected,stored,failed,peak_payload_bytes,p95_queue_ms,max_queue_ms,drain_ms,stored_per_second,within_fixture_goals
-steady,64,64,0,63,1,1024,0.1,27.4,2.6,20.7,True
-bursts-pause-recovery,660,148,512,147,1,66560,2043.2,2230.2,1664.2,28.8,False

@@ -1,6 +1,0 @@
-new Task: before Start=Created; after Start(lane) used lane=True
-configured factory: static delegate received job 7
-nested submission: StartNew inherited lane=True; Task.Run used Default=True
-outer completed; inner and unwrapped pending; another lane job ran
-released gate; unwrapped result=42
-pre-canceled submission: status=Canceled; delegate runs=0

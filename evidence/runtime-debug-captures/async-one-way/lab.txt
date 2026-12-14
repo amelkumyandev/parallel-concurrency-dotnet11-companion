@@ -1,3 +1,0 @@
-One-way dependency: input, producer, and consumer all completed.
-READY pid=42420 mode=async-one-way the operation completed and its result checks passed
-Unrelated ThreadPool probe callbacks completed: 30

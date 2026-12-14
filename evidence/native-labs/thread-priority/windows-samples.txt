@@ -1,8 +1,0 @@
-Native scheduler-state samples, PID=30692, worker CPU=0, observer CPU=1
-L native TID=21016, BelowNormal; H native TID=35012, Highest
-   9.864 ms  before wake: L Running base/current=7/8; H Wait base/current=10/11
-  12.062 ms  observer opens H gate
-  17.558 ms  H running: L Ready base/current=7/8; H Running base/current=10/11
-  17.582 ms  observer asks H to park
-  22.000 ms  after H parks: L Running base/current=7/8; H Wait base/current=10/11
-Both workers joined.

@@ -1,2 +1,0 @@
-Writing dump with heap to <capture-root>\canonical\async-one-way\ready.dmp
-Complete

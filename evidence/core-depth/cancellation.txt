@@ -1,7 +1,0 @@
-request -> linked child=True; sibling shutdown=False; Cancel callback used caller=True
-Register after cancellation: callback ran before Register returned
-CancelAsync: signal set; callback running; notification and disposal pending
-second CancelAsync returned completed while first notification was pending
-callback returned; notification and registration disposal completed
-observer canceled its wait; underlying operation later returned 42
-delegate task: associated requested token=Canceled; foreign token=Faulted

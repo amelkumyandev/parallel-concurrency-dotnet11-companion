@@ -1,7 +1,0 @@
-new Thread: alive=False; state includes Unstarted=True
-publisher live: managed=4; pool=False
-await entered on managed=2; pool=False
-promise=WaitingForActivation; observing method=WaitingForActivation; gate closed
-independent Task.Run: task=1; CurrentId matched=True; managed=5; pool=True; observer pending
-resumed after publication: managed=5; pool=True; ambient=request-A; result=42
-after Join: publisher alive=False; promise=RanToCompletion

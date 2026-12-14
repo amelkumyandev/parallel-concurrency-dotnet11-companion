@@ -1,2 +1,0 @@
-ready=True | enter after caller | done on return=True | result=42
-ready=False | enter caller after | done on return=False | result=42

@@ -1,4 +1,0 @@
-ATTACH pid=39132 mode=scheduler-blocking
-READY pid=39132 mode=scheduler-blocking parent reaches Task.Wait with child queued to its own lane
-The parent's blocking wait ended, it returned the lane, and the queued child ran.
-Unrelated ThreadPool probe callbacks completed: 3
