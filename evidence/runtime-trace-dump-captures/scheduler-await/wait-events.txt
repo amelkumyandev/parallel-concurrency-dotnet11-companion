@@ -1,0 +1,31 @@
+   13.347 ms  0x8850  Step name="scenario.begin"
+   18.768 ms  0x7408  Step name="scheduler.parent.await"
+   19.985 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+   20.857 ms  0x7408  Step name="scheduler.child.executed"
+   21.525 ms  0xA2A0  WaitHandleWait/Stop ClrInstanceID=0
+   21.631 ms  0x7408  Step name="scheduler.parent.resumed"
+   34.325 ms  0x8850  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x28C7B4A4C78 ClrInstanceID=0
+   34.338 ms  0x7408  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x28C7B498F98 ClrInstanceID=0
+   34.738 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+   35.379 ms  0xA504  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4AD430 ClrInstanceID=0
+   35.470 ms  0xA2A0  WaitHandleWait/Stop ClrInstanceID=0
+   35.486 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+   37.017 ms  0x7408  WaitHandleWait/Stop ClrInstanceID=0
+   39.638 ms  0x8850  WaitHandleWait/Stop ClrInstanceID=0
+   39.666 ms  0x8850  Step name="after-fix.ready"
+  282.157 ms  0xA2A0  WaitHandleWait/Stop ClrInstanceID=0
+  282.303 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+  282.374 ms  0xA2A0  WaitHandleWait/Stop ClrInstanceID=0
+  282.393 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+  506.266 ms  0xA2A0  WaitHandleWait/Stop ClrInstanceID=0
+  506.325 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+  506.327 ms  0xA2A0  WaitHandleWait/Stop ClrInstanceID=0
+  506.331 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+  533.423 ms  0xA2A0  WaitHandleWait/Stop ClrInstanceID=0
+  533.516 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+  533.544 ms  0xA2A0  WaitHandleWait/Stop ClrInstanceID=0
+  533.549 ms  0xA2A0  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4A3F78 ClrInstanceID=0
+  549.433 ms  0xA504  WaitHandleWait/Stop ClrInstanceID=0
+  549.669 ms  0xA504  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x28C7B4AD430 ClrInstanceID=0
+  611.685 ms  0x8850  Step name="observer.release"
+  611.785 ms  0x8850  Step name="scenario.checked"

@@ -1,0 +1,2 @@
+A reads 0 -> B writes 1 -> A sees 1
+outer complete, inner suspended at checkpoint; stale write rejected

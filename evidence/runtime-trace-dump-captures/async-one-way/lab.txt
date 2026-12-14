@@ -1,0 +1,4 @@
+ATTACH pid=32780 mode=async-one-way
+One-way dependency: input, producer, and consumer all completed.
+READY pid=32780 mode=async-one-way the operation completed and its result checks passed
+Unrelated ThreadPool probe callbacks completed: 3

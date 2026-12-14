@@ -1,0 +1,4 @@
+ATTACH pid=3556 mode=collection-reordered
+The add outside the gate succeeded and its item became available.
+READY pid=3556 mode=collection-reordered the operation completed and its result checks passed
+Unrelated ThreadPool probe callbacks completed: 4

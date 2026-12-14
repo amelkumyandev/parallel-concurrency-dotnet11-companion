@@ -1,0 +1,15 @@
+Loading core dump: <capture-root>\canonical\async-cycle\ready.dmp ...
+Name:        System.Threading.Tasks.TaskCompletionSource
+MethodTable: 00007ff94300e148
+Size:        24(0x18) bytes
+File:        <dotnet-sdk>\shared\Microsoft.NETCore.App\11.0.1\System.Private.CoreLib.dll
+Fields:
+              MT    Field   Offset                 Type   VT     Attr            Value Name
+00007ff943003ad8 04000fca        8 ...eading.Tasks.Task   No instance 00000296f34a4200 _task
+Name:        System.Threading.Tasks.TaskCompletionSource
+MethodTable: 00007ff94300e148
+Size:        24(0x18) bytes
+File:        <dotnet-sdk>\shared\Microsoft.NETCore.App\11.0.1\System.Private.CoreLib.dll
+Fields:
+              MT    Field   Offset                 Type   VT     Attr            Value Name
+00007ff943003ad8 04000fca        8 ...eading.Tasks.Task   No instance 00000296f34a41a8 _task

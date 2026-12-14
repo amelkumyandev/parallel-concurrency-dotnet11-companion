@@ -1,0 +1,22 @@
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 10/10   #P:16
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+     book-waiter-8196    [009] ..... 136261.291881: tracing_mark_write: book_scheduler identity tid=5195
+          <idle>-0       [009] dNh2. 136261.350667: sched_wakeup: comm=book-waiter pid=8196 prio=120 target_cpu=009
+          <idle>-0       [009] d..2. 136261.350748: sched_switch: prev_comm=swapper/9 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=book-waiter next_pid=8196 next_prio=120
+     book-waiter-8196    [009] ..... 136261.350825: tracing_mark_write: book_scheduler park-request tid=5195
+     book-waiter-8196    [009] d..2. 136261.350845: sched_switch: prev_comm=book-waiter prev_pid=8196 prev_prio=120 prev_state=S ==> next_comm=swapper/9 next_pid=0 next_prio=120
+          dotnet-8188    [003] ..... 136261.352594: tracing_mark_write: book_scheduler application-release tid=5195
+          <idle>-0       [009] dNh2. 136261.352636: sched_wakeup: comm=book-waiter pid=8196 prio=120 target_cpu=009
+          <idle>-0       [009] d..2. 136261.352642: sched_switch: prev_comm=swapper/9 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=book-waiter next_pid=8196 next_prio=120
+     book-waiter-8196    [009] ..... 136261.352661: tracing_mark_write: book_scheduler worker-resumed tid=5195
+     book-waiter-8196    [009] d..2. 136261.352898: sched_switch: prev_comm=book-waiter prev_pid=8196 prev_prio=120 prev_state=X ==> next_comm=swapper/9 next_pid=0 next_prio=120

@@ -1,0 +1,85 @@
+Loading core dump: <capture-root>\canonical\collection-reordered\ready.dmp ...
+ThreadCount:      8
+UnstartedThread:  0
+BackgroundThread: 7
+PendingThread:    0
+DeadThread:       0
+Hosted Runtime:   no
+                                                                                                            Lock  
+ DBG   ID     OSID ThreadOBJ           State GC Mode     GC Alloc Context                  Domain           Count Apt Exception
+   6    1     632c 00000295CA795D00    21200 Preemptive  00000295CF0AB160:00000295CF0AD090 00000295CA7A7840 -00001 MTA (Finalizer) 
+   0    2     6f1c 00000295CC3ADD60  202a000 Preemptive  00000295CF0B0868:00000295CF0B0FD0 00000295CA7A7840 -00001 Ukn 
+   7    3     859c 00000295CC3AEE50    2b200 Preemptive  0000000000000000:0000000000000000 00000295CA7A7840 -00001 MTA 
+   4    4     895c 00000295CA77CB30    20200 Preemptive  00000295CF0A2178:00000295CF0A2FF0 00000295CA7A7840 -00001 Ukn 
+   9    5     1304 00000295CA82F410  102b200 Preemptive  00000295CF0AD368:00000295CF0AF0B0 00000295CA7A7840 -00001 MTA (Threadpool Worker) 
+  10    6     a578 00000295A618A420  302b200 Preemptive  00000295CF0A7578:00000295CF0A9050 00000295CA7A7840 -00001 MTA (Threadpool Worker) 
+  11    7     5c7c 00000295A619B9E0  102b200 Preemptive  00000295CF0A9410:00000295CF0AB070 00000295CA7A7840 -00001 MTA (Threadpool Worker) 
+  12    8     8abc 00000295A6163980  202b200 Preemptive  00000295CF0B1078:00000295CF0B2FF0 00000295CA7A7840 -00001 MTA 
+Index         SyncBlock MonitorHeld Recursion Owning Thread Info          SyncBlock Owner
+-----------------------------
+Total           0
+CCW             0
+RCW             0
+ComClassFactory 0
+Free            0
+OS Thread Id: 0x632c
+        Child SP               IP Call Site
+000000BDFEAFF930 00007ffa38fd6464 [DebuggerU2MCatchHandlerFrame: 000000bdfeaff930] 
+OS Thread Id: 0x6f1c
+        Child SP               IP Call Site
+000000BDFDFBDF50 00007ffa38fd6a64 [InlinedCallFrame: 000000bdfdfbdf50] 
+000000BDFDFBDF50 00007ff92f96d72e [InlinedCallFrame: 000000bdfdfbdf50] 
+000000BDFDFBDF20 00007FF92F96D72E System.Threading.Thread.SleepInternal(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Thread.Windows.cs @ 52]
+000000BDFDFBDFF0 00007FF92F96CE25 System.Threading.Thread.Sleep(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Thread.cs @ 374]
+000000BDFDFBE020 00007FF942E28648 LabObservation.Record(System.String, System.Threading.Tasks.Task, Boolean, Boolean) [<repository>\src\chapters\runtime-internals\LabObservation.cs @ 62]
+000000BDFDFBE200 00007FF942E23E5E Program+<<Main>$>d__0.MoveNext() [<repository>\src\chapters\runtime-internals\Program.cs @ 40]
+000000BDFDFBE3E0 00007FF942E236D5 System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[[Program+<<Main>$>d__0, RuntimeInternals]](<<Main>$>d__0 ByRef) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices/AsyncMethodBuilderCore.cs @ 38]
+000000BDFDFBE450 00007FF942E2365C System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Int32, System.Private.CoreLib]].Start[[Program+<<Main>$>d__0, RuntimeInternals]](<<Main>$>d__0 ByRef) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices/AsyncTaskMethodBuilderT.cs @ 35]
+000000BDFDFBE480 00007FF942E2360E Program.<Main>$(System.String[])
+000000BDFDFBE4D0 00007FF942E235A8 Program.<Main>(System.String[])
+000000BDFDFBE500 00007FF92F863DFD System.Environment.CallEntryPoint(IntPtr, System.String[]*, Int32*, Boolean, System.Exception*) [/_/src/runtime/src/coreclr/System.Private.CoreLib/src/System/Environment.CoreCLR.cs @ 155]
+OS Thread Id: 0x859c
+        Child SP               IP Call Site
+000000BDFEC7FA20 00007ffa38fd6464 [DebuggerU2MCatchHandlerFrame: 000000bdfec7fa20] 
+OS Thread Id: 0x895c
+        Child SP               IP Call Site
+OS Thread Id: 0x1304
+        Child SP               IP Call Site
+000000BDFEF7F750 00007ffa38fda054 [InlinedCallFrame: 000000bdfef7f750] 
+000000BDFEF7F750 00007ff92f977021 [InlinedCallFrame: 000000bdfef7f750] 
+000000BDFEF7F710 00007FF92F977021 System.Threading.LowLevelThreadBlocker.TimedWait(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelThreadBlocker.cs @ 158]
+000000BDFEF7F800 00007FF92F98F791 System.Threading.LowLevelLifoSemaphore.Block(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 343]
+000000BDFEF7F8E0 00007FF92F98F45C System.Threading.LowLevelLifoSemaphore.WaitAsWaiter(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 217]
+000000BDFEF7F9C0 00007FF92F98E78A System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart() [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/PortableThreadPool.WorkerThread.cs @ 127]
+000000BDFEF7FAB0 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000BDFEF7FCD0 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000bdfef7fcd0] 
+OS Thread Id: 0xa578
+        Child SP               IP Call Site
+000000BDFDFFF958 00007ffa38fd6f34 [InlinedCallFrame: 000000bdfdfff958] 
+000000BDFDFFF958 00007ff92f985e06 [InlinedCallFrame: 000000bdfdfff958] 
+000000BDFDFFF910 00007FF92F985E06 System.Threading.WaitHandle.WaitForMultipleObjectsIgnoringSyncContext(IntPtr*, Int32, Boolean, Int32, Boolean) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/WaitHandle.Windows.cs @ 72]
+000000BDFDFFFA00 00007FF92F984CCC System.Threading.WaitHandle.WaitOneNoCheck(Int32, Boolean, System.Object, WaitHandleWaitSourceMap) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/WaitHandle.cs @ 182]
+000000BDFDFFFAA0 00007FF92F98B8F1 System.Threading.PortableThreadPool+GateThread.GateThreadStart()
+000000BDFDFFFBF0 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000BDFDFFFE10 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000bdfdfffe10] 
+OS Thread Id: 0x5c7c
+        Child SP               IP Call Site
+000000BDFF0FF8E0 00007ffa38fda054 [InlinedCallFrame: 000000bdff0ff8e0] 
+000000BDFF0FF8E0 00007ff92f977021 [InlinedCallFrame: 000000bdff0ff8e0] 
+000000BDFF0FF8A0 00007FF92F977021 System.Threading.LowLevelThreadBlocker.TimedWait(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelThreadBlocker.cs @ 158]
+000000BDFF0FF990 00007FF92F98F791 System.Threading.LowLevelLifoSemaphore.Block(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 343]
+000000BDFF0FFA70 00007FF92F98F45C System.Threading.LowLevelLifoSemaphore.WaitAsWaiter(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 217]
+000000BDFF0FFB50 00007FF92F98E78A System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart() [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/PortableThreadPool.WorkerThread.cs @ 127]
+000000BDFF0FFC40 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000BDFF0FFE60 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000bdff0ffe60] 
+OS Thread Id: 0x8abc
+        Child SP               IP Call Site
+000000BDFF27F768 00007ffa38fd6f34 [InlinedCallFrame: 000000bdff27f768] 
+000000BDFF27F768 00007ff92f985e06 [InlinedCallFrame: 000000bdff27f768] 
+000000BDFF27F720 00007FF92F985E06 System.Threading.WaitHandle.WaitForMultipleObjectsIgnoringSyncContext(IntPtr*, Int32, Boolean, Int32, Boolean) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/WaitHandle.Windows.cs @ 72]
+000000BDFF27F810 00007FF92F984CCC System.Threading.WaitHandle.WaitOneNoCheck(Int32, Boolean, System.Object, WaitHandleWaitSourceMap) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/WaitHandle.cs @ 182]
+000000BDFF27F8B0 00007FF92F983117 System.Threading.TimerQueue.TimerThread() [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/TimerQueue.Portable.cs @ 93]
+000000BDFF27F950 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000BDFF27FB70 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000bdff27fb70] 
+Warning: .NET 11+ uses runtime-async which changes how async state machines work.
+The dump async command doesn't fully support .NET 11+ async stacks. They may be incomplete or missing.

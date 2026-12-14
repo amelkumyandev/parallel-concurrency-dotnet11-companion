@@ -1,0 +1,70 @@
+Microsoft Windows 10.0.26300 | X64 | .NET 11.0.1
+; Assembly listing for method Labs:SimdSum(int[]):int (FullOpts)
+; Emitting BLENDED_CODE for x64 + VEX on Windows
+; FullOpts code
+; optimized code
+; rsp based frame
+; fully interruptible
+; No PGO data
+; 0 inlinees with PGO data; 0 single block inlinees; 1 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+       sub      rsp, 40
+ 
+G_M000_IG02:                ;; offset=0x0004
+       xor      eax, eax
+       vxorps   ymm0, ymm0, ymm0
+       mov      edx, dword ptr [rcx+0x08]
+       mov      r8d, edx
+       sub      r8d, 8
+       js       SHORT G_M000_IG04
+       align    [10 bytes for IG03]
+ 
+G_M000_IG03:                ;; offset=0x0020
+       mov      r10d, edx
+       sub      r10d, eax
+       cmp      r10d, 8
+       jl       SHORT G_M000_IG08
+       mov      r10d, eax
+       vpaddd   ymm0, ymm0, ymmword ptr [rcx+4*r10+0x10]
+       add      eax, 8
+       cmp      r8d, eax
+       jge      SHORT G_M000_IG03
+ 
+G_M000_IG04:                ;; offset=0x003E
+       vextracti128 xmm1, ymm0
+       vpaddd   xmm0, xmm1, xmm0
+       vpsrldq  xmm1, xmm0, 8
+       vpaddd   xmm0, xmm1, xmm0
+       vpsrldq  xmm1, xmm0, 4
+       vpaddd   xmm0, xmm1, xmm0
+       vmovd    r8d, xmm0
+       cmp      edx, eax
+       jle      SHORT G_M000_IG06
+       align    [0 bytes for IG05]
+ 
+G_M000_IG05:                ;; offset=0x0063
+       mov      r10d, eax
+       add      r8d, dword ptr [rcx+4*r10+0x10]
+       inc      eax
+       cmp      edx, eax
+       jg       SHORT G_M000_IG05
+ 
+G_M000_IG06:                ;; offset=0x0071
+       mov      eax, r8d
+ 
+G_M000_IG07:                ;; offset=0x0074
+       vzeroupper 
+       add      rsp, 40
+       ret      
+ 
+G_M000_IG08:                ;; offset=0x007C
+       call     [System.ThrowHelper:ThrowArgumentOutOfRange_IndexMustBeLessOrEqualException()]
+       int3     
+ 
+; Total bytes of code 131
+
+  bytes=32780, lanes=8, sum=12291, scalar/SIMD 0.004/0.001 ms
+  bytes=8388620, lanes=8, sum=3145731, scalar/SIMD 0.972/0.423 ms
+  bytes=33554444, lanes=8, sum=12582915, scalar/SIMD 4.834/1.906 ms
+Chapter 26 passed

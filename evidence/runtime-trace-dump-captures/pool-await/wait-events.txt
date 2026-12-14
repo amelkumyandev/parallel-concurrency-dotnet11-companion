@@ -1,0 +1,15 @@
+   15.107 ms  0x1E5C  Step name="scenario.begin"
+   37.125 ms  0x7018  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x273DB8A74B0 ClrInstanceID=0
+   37.141 ms  0x5AF4  Step name="pool.handler.await"
+   38.218 ms  0x1C08  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x273DB8A9288 ClrInstanceID=0
+   38.239 ms  0x1C08  WaitHandleWait/Stop ClrInstanceID=0
+   38.246 ms  0x1C08  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x273DB8A9288 ClrInstanceID=0
+   42.977 ms  0x5AF4  Step name="pool.callback.executed"
+   43.594 ms  0x1E5C  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x273DB8A99A8 ClrInstanceID=0
+   43.874 ms  0x5AF4  Step name="pool.handler.resumed"
+   47.901 ms  0x1E5C  WaitHandleWait/Stop ClrInstanceID=0
+   47.947 ms  0x1E5C  Step name="after-fix.ready"
+  587.533 ms  0x7018  WaitHandleWait/Stop ClrInstanceID=0
+  587.757 ms  0x7018  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x273DB8A74B0 ClrInstanceID=0
+  691.373 ms  0x1E5C  Step name="observer.release"
+  691.555 ms  0x1E5C  Step name="scenario.checked"

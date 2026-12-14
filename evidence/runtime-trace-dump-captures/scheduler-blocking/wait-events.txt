@@ -1,0 +1,30 @@
+   25.483 ms  0xA344  Step name="scenario.begin"
+   29.893 ms  0x1BCC  Step name="scheduler.parent.block"
+   30.867 ms  0x6F7C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0A3F30 ClrInstanceID=0
+   32.729 ms  0xA344  Step name="before-fix.ready"
+   32.732 ms  0x6F7C  WaitHandleWait/Stop ClrInstanceID=0
+   40.826 ms  0x1BCC  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x29ECB0A5E18 ClrInstanceID=0
+   41.440 ms  0x6F7C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0A3F30 ClrInstanceID=0
+   41.850 ms  0x31C8  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0AF450 ClrInstanceID=0
+   42.036 ms  0x6F7C  WaitHandleWait/Stop ClrInstanceID=0
+   42.062 ms  0x6F7C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0A3F30 ClrInstanceID=0
+  545.653 ms  0x31C8  WaitHandleWait/Stop ClrInstanceID=0
+  545.673 ms  0x6F7C  WaitHandleWait/Stop ClrInstanceID=0
+  545.793 ms  0x6F7C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0A3F30 ClrInstanceID=0
+  545.863 ms  0x6F7C  WaitHandleWait/Stop ClrInstanceID=0
+  545.881 ms  0x6F7C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0A3F30 ClrInstanceID=0
+  546.135 ms  0x31C8  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0AF450 ClrInstanceID=0
+  557.519 ms  0x6F7C  WaitHandleWait/Stop ClrInstanceID=0
+  557.584 ms  0x6F7C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0A3F30 ClrInstanceID=0
+  557.589 ms  0x6F7C  WaitHandleWait/Stop ClrInstanceID=0
+  557.594 ms  0x6F7C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0A3F30 ClrInstanceID=0
+  658.399 ms  0xA344  Step name="observer.release"
+  658.605 ms  0x1BCC  WaitHandleWait/Stop ClrInstanceID=0
+  658.957 ms  0x6F7C  WaitHandleWait/Stop ClrInstanceID=0
+  659.001 ms  0x6F7C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x29ECB0A3F30 ClrInstanceID=0
+  660.403 ms  0xA344  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x29ECB0AC140 ClrInstanceID=0
+  661.528 ms  0x1BCC  Step name="scheduler.child.executed"
+  661.822 ms  0x1BCC  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x29ECB098FB8 ClrInstanceID=0
+  665.470 ms  0x1BCC  WaitHandleWait/Stop ClrInstanceID=0
+  665.942 ms  0xA344  WaitHandleWait/Stop ClrInstanceID=0
+  665.996 ms  0xA344  Step name="scenario.checked"

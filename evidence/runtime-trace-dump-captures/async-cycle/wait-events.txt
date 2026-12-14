@@ -1,0 +1,32 @@
+   12.144 ms  0x99E4  Step name="scenario.begin"
+   15.425 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+   15.481 ms  0x99E4  DependsOn waiting="A" required="B terminal"
+   17.317 ms  0x99E4  DependsOn waiting="B" required="A terminal"
+   30.085 ms  0x6CC4  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34AB410 ClrInstanceID=0
+   31.009 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+   31.065 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+   31.120 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+   31.125 ms  0x99E4  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x296F34A7E48 ClrInstanceID=0
+   31.148 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+   31.813 ms  0x99E4  WaitHandleWait/Stop ClrInstanceID=0
+   31.835 ms  0x99E4  Step name="before-fix.ready"
+  293.919 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+  294.033 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+  294.091 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+  294.108 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+  357.105 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+  357.208 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+  357.270 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+  357.455 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+  579.654 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+  579.660 ms  0x6CC4  WaitHandleWait/Stop ClrInstanceID=0
+  579.716 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+  579.742 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+  579.784 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+  580.011 ms  0x6CC4  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34AB410 ClrInstanceID=0
+  688.686 ms  0x99E4  Step name="observer.release"
+  689.106 ms  0x348C  WaitHandleWait/Stop ClrInstanceID=0
+  689.141 ms  0x348C  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x296F34A3558 ClrInstanceID=0
+  689.195 ms  0x99E4  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x296F34A81A8 ClrInstanceID=0
+  694.009 ms  0x99E4  WaitHandleWait/Stop ClrInstanceID=0
+  694.043 ms  0x99E4  Step name="scenario.checked"

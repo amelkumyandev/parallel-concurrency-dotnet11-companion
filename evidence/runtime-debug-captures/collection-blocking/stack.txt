@@ -1,0 +1,79 @@
+Thread (0x31C):
+  [Native Frames]
+  System.Private.CoreLib.il!System.Threading.Thread.Sleep(int32)
+  RuntimeInternals!LabObservation.Record(class System.String,class System.Threading.Tasks.Task,bool,bool)
+  RuntimeInternals!Program+<<Main>$>d__0.MoveNext()
+  System.Private.CoreLib.il!System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start(!!0&)
+  System.Private.CoreLib.il!System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[System.Int32].Start(!!0&)
+  RuntimeInternals!Program.<Main>$(class System.String[])
+  RuntimeInternals!Program.<Main>(class System.String[])
+  System.Private.CoreLib.il!System.Environment.CallEntryPoint(int,class System.String[]*,int32*,bool,class System.Exception*)
+
+Thread (0xA0F0):
+  [Native Frames]
+  System.Private.CoreLib.il!System.Threading.WaitHandle.WaitForMultipleObjectsIgnoringSyncContext(int*,int32,bool,int32,bool)
+  System.Private.CoreLib.il!System.Threading.WaitHandle.WaitOneNoCheck(int32,bool,class System.Object,value class WaitHandleWaitSourceMap)
+  System.Private.CoreLib.il!System.Threading.Lock.TryEnterSlow(int32,int32)
+  System.Private.CoreLib.il!System.Threading.Lock.Enter()
+  System.Private.CoreLib.il!System.Threading.Monitor.Enter(class System.Object)
+  System.Private.CoreLib.il!System.Threading.Monitor.Enter(class System.Object,bool&)
+  RuntimeInternals!Program+<>c__DisplayClass0_4.<<Main>$>b__18()
+  System.Private.CoreLib.il!System.Threading.Tasks.Task`1[System.Int32].InnerInvoke()
+  System.Private.CoreLib.il!System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(class System.Threading.Thread,class System.Threading.ExecutionContext,class System.Threading.ContextCallback,class System.Object)
+  System.Private.CoreLib.il!System.Threading.Tasks.Task.ExecuteWithThreadLocal(class System.Threading.Tasks.Task&,class System.Threading.Thread)
+  System.Private.CoreLib.il!System.Threading.ThreadPoolWorkQueue.Dispatch()
+  System.Private.CoreLib.il!System.Threading.PortableThreadPool+WorkerThread.WorkerDoWork(class System.Threading.PortableThreadPool)
+  System.Private.CoreLib.il!System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart()
+  System.Private.CoreLib.il!System.Threading.Thread.StartCallback(class System.Threading.Thread*)
+
+Thread (0x99F4):
+  [Native Frames]
+  System.Private.CoreLib.il!System.Threading.WaitHandle.WaitOneNoCheck(int32,bool,class System.Object,value class WaitHandleWaitSourceMap)
+  System.Private.CoreLib.il!System.Threading.PortableThreadPool+GateThread.GateThreadStart()
+  System.Private.CoreLib.il!System.Threading.Thread.StartCallback(class System.Threading.Thread*)
+
+Thread (0x4A40):
+  [Native Frames]
+  System.Private.CoreLib.il!System.Threading.WaitHandle.WaitForMultipleObjectsIgnoringSyncContext(int*,int32,bool,int32,bool)
+  System.Private.CoreLib.il!System.Threading.WaitHandle.WaitOneNoCheck(int32,bool,class System.Object,value class WaitHandleWaitSourceMap)
+  System.Private.CoreLib.il!System.Threading.Condition.Wait(int32,class System.Object)
+  System.Private.CoreLib.il!System.Threading.SemaphoreSlim.WaitUntilCountOrTimeout(int64,int64,value class System.Threading.CancellationToken)
+  System.Private.CoreLib.il!System.Threading.SemaphoreSlim.WaitCore(int64,value class System.Threading.CancellationToken)
+  System.Collections.Concurrent.il!System.Collections.Concurrent.BlockingCollection`1[System.Int32].TryAddWithNoTimeValidation(!0,int32,value class System.Threading.CancellationToken)
+  System.Collections.Concurrent.il!System.Collections.Concurrent.BlockingCollection`1[System.Int32].TryAdd(!0,int32,value class System.Threading.CancellationToken)
+  RuntimeInternals!Program+<>c__DisplayClass0_4.<<Main>$>b__19()
+  System.Private.CoreLib.il!System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(class System.Threading.Thread,class System.Threading.ExecutionContext,class System.Threading.ContextCallback,class System.Object)
+  System.Private.CoreLib.il!System.Threading.Tasks.Task.ExecuteWithThreadLocal(class System.Threading.Tasks.Task&,class System.Threading.Thread)
+  System.Private.CoreLib.il!System.Threading.ThreadPoolWorkQueue.Dispatch()
+  System.Private.CoreLib.il!System.Threading.PortableThreadPool+WorkerThread.WorkerDoWork(class System.Threading.PortableThreadPool)
+  System.Private.CoreLib.il!System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart()
+  System.Private.CoreLib.il!System.Threading.Thread.StartCallback(class System.Threading.Thread*)
+
+Thread (0x8248):
+  [Native Frames]
+  System.Private.CoreLib.il!System.Threading.LowLevelLifoSemaphore.Block(int32)
+  System.Private.CoreLib.il!System.Threading.LowLevelLifoSemaphore.WaitAsWaiter(int32)
+  System.Private.CoreLib.il!System.Threading.LowLevelLifoSemaphore.WaitSlow(int32)
+  System.Private.CoreLib.il!System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart()
+  System.Private.CoreLib.il!System.Threading.Thread.StartCallback(class System.Threading.Thread*)
+
+Thread (0x5D58):
+  [Native Frames]
+  System.Private.CoreLib.il!System.Threading.WaitHandle.WaitOneNoCheck(int32,bool,class System.Object,value class WaitHandleWaitSourceMap)
+  System.Private.CoreLib.il!System.Threading.TimerQueue.TimerThread()
+  System.Private.CoreLib.il!System.Threading.Thread.StartCallback(class System.Threading.Thread*)
+
+Thread (0x2110):
+  [Native Frames]
+  System.Private.CoreLib.il!System.Threading.LowLevelLifoSemaphore.Block(int32)
+  System.Private.CoreLib.il!System.Threading.LowLevelLifoSemaphore.WaitAsWaiter(int32)
+  System.Private.CoreLib.il!System.Threading.LowLevelLifoSemaphore.WaitSlow(int32)
+  System.Private.CoreLib.il!System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart()
+  System.Private.CoreLib.il!System.Threading.Thread.StartCallback(class System.Threading.Thread*)
+
+Thread (0x8340):
+  [Native Frames]
+  System.Private.CoreLib.il!System.Threading.WaitHandle.WaitOneNoCheck(int32,bool,class System.Object,value class WaitHandleWaitSourceMap)
+  System.Private.CoreLib.il!System.Diagnostics.Tracing.CounterGroup.PollForValues()
+  System.Private.CoreLib.il!System.Threading.Thread.StartCallback(class System.Threading.Thread*)
+

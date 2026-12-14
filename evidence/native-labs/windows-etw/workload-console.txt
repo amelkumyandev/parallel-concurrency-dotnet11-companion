@@ -1,0 +1,4 @@
+pid=30224 workerManaged=4 workerTid=19616 releaseTid=21344
+Observed worker in Windows Wait state; holding the gate closed for 250 ms.
+Releasing the gate.
+Worker resumed and joined.

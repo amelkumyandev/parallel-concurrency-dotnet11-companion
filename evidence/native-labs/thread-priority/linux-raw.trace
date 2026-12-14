@@ -1,0 +1,161 @@
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 149/149   #P:16
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+          bpl890-6357    [001] d..2. 150714.187689: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=120 prev_state=D ==> next_comm=migration/1 next_pid=21 next_prio=0
+          <idle>-0       [000] dNh2. 150714.187876: sched_wakeup: comm=bpl890 pid=6357 prio=120 target_cpu=000
+          <idle>-0       [000] d..2. 150714.187880: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bpl890 next_pid=6357 next_prio=120
+          bpl890-6357    [000] d..2. 150714.187927: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+          bph890-6358    [001] d..2. 150714.187941: sched_switch: prev_comm=bph890 prev_pid=6358 prev_prio=120 prev_state=D ==> next_comm=migration/1 next_pid=21 next_prio=0
+          <idle>-0       [000] dNh2. 150714.187966: sched_wakeup: comm=bph890 pid=6358 prio=120 target_cpu=000
+          <idle>-0       [000] d..2. 150714.187968: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bph890 next_pid=6358 next_prio=120
+          bph890-6358    [000] d..2. 150714.187977: sched_switch: prev_comm=bph890 prev_pid=6358 prev_prio=120 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+  priority-linux-6356    [001] ..... 150714.188011: tracing_mark_write: book_priority identity-low name=bpl890 tid=2193 nice=10 cpu=0
+  priority-linux-6356    [001] ..... 150714.188013: tracing_mark_write: book_priority identity-high name=bph890 tid=2194 nice=0 cpu=0
+          <idle>-0       [000] dNh2. 150714.188049: sched_wakeup: comm=bpl890 pid=6357 prio=130 target_cpu=000
+          <idle>-0       [000] d..2. 150714.188064: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] ..... 150714.188074: tracing_mark_write: book_priority run name=bpl890 tid=2193 nice=10 cpu=0
+          bpl890-6357    [000] d..2. 150714.208033: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:3 next_pid=692 next_prio=120
+     kworker/0:3-692     [000] d..2. 150714.208040: sched_switch: prev_comm=kworker/0:3 prev_pid=692 prev_prio=120 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.220021: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:3 next_pid=692 next_prio=120
+     kworker/0:3-692     [000] d..2. 150714.220082: sched_switch: prev_comm=kworker/0:3 prev_pid=692 prev_prio=120 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.245512: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.245568: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+  priority-linux-6356    [001] ..... 150714.248073: tracing_mark_write: book_priority open-high name=bph890 tid=2194 nice=0 cpu=0
+  priority-linux-6356    [001] d..3. 150714.248083: sched_wakeup: comm=bph890 pid=6358 prio=120 target_cpu=000
+          bpl890-6357    [000] d..2. 150714.248086: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=bph890 next_pid=6358 next_prio=120
+          bph890-6358    [000] ..... 150714.248095: tracing_mark_write: book_priority run name=bph890 tid=2194 nice=0 cpu=0
+          bph890-6358    [000] d..2. 150714.252010: sched_switch: prev_comm=bph890 prev_pid=6358 prev_prio=120 prev_state=R ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.256009: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=bph890 next_pid=6358 next_prio=120
+          bph890-6358    [000] d..2. 150714.292010: sched_switch: prev_comm=bph890 prev_pid=6358 prev_prio=120 prev_state=R ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.296007: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=bph890 next_pid=6358 next_prio=120
+          bph890-6358    [000] ..... 150714.303008: tracing_mark_write: book_priority park name=bph890 tid=2194 nice=0 cpu=0
+          bph890-6358    [000] d..2. 150714.303014: sched_switch: prev_comm=bph890 prev_pid=6358 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.348010: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.348069: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.448459: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.448514: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.506458: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.506556: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.506639: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.506676: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.506701: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.506710: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.506738: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.506750: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.506774: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.506788: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.524080: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:3 next_pid=692 next_prio=120
+     kworker/0:3-692     [000] d..2. 150714.524089: sched_switch: prev_comm=kworker/0:3 prev_pid=692 prev_prio=120 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.531964: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.531972: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.536027: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.536034: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.537195: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.537200: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.537381: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.537385: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.538901: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.538907: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.539040: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.539044: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.540386: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.540396: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.540553: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.540609: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.549107: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.549114: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.549270: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.549274: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.549452: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=erts_sched_1 next_pid=6217 next_prio=120
+    erts_sched_1-6217    [000] d..2. 150714.549515: sched_switch: prev_comm=erts_sched_1 prev_pid=6217 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.550520: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.550525: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.550659: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.550663: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.551847: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.551852: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.551987: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.551991: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.553342: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.553349: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.553477: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.553481: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.554541: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.554551: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.554688: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.554692: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.557646: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.557653: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.557778: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.557782: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.558853: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.558857: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.559010: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.559016: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.567789: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.567798: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.567947: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.567952: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.569138: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.569146: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.569284: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.569288: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.571000: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.571004: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.571146: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.571164: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.573074: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.573080: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.573245: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.573249: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.574332: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.574337: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.574480: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.574484: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.576690: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.576695: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.576869: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.576873: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.578113: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.578118: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.578249: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.578253: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.585183: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.585191: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.585406: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.585413: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.586932: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.586936: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.587062: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.587067: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.588160: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.588168: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.588307: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.588312: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.592029: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=ksoftirqd/0 next_pid=16 next_prio=120
+     ksoftirqd/0-16      [000] d..2. 150714.592033: sched_switch: prev_comm=ksoftirqd/0 prev_pid=16 prev_prio=120 prev_state=S ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.596282: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.596290: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.596446: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.596450: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.597716: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.597721: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.597889: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=R ==> next_comm=kworker/0:1H next_pid=250 next_prio=100
+    kworker/0:1H-250     [000] d..2. 150714.597893: sched_switch: prev_comm=kworker/0:1H prev_pid=250 prev_prio=100 prev_state=I ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] ..... 150714.598178: tracing_mark_write: book_priority park name=bpl890 tid=2193 nice=10 cpu=0
+          bpl890-6357    [000] d..2. 150714.598183: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=S ==> next_comm=swapper/0 next_pid=0 next_prio=120
+  priority-linux-6356    [001] ..... 150714.648258: tracing_mark_write: book_priority cleanup name=bph890 tid=2194 nice=0 cpu=0
+          <idle>-0       [000] dNh2. 150714.648292: sched_wakeup: comm=bph890 pid=6358 prio=120 target_cpu=000
+          <idle>-0       [000] dNh2. 150714.648293: sched_wakeup: comm=bpl890 pid=6357 prio=130 target_cpu=000
+          <idle>-0       [000] d..2. 150714.648297: sched_switch: prev_comm=swapper/0 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=bph890 next_pid=6358 next_prio=120
+          bph890-6358    [000] d..2. 150714.648347: sched_switch: prev_comm=bph890 prev_pid=6358 prev_prio=120 prev_state=X ==> next_comm=bpl890 next_pid=6357 next_prio=130
+          bpl890-6357    [000] d..2. 150714.648365: sched_switch: prev_comm=bpl890 prev_pid=6357 prev_prio=130 prev_state=X ==> next_comm=swapper/0 next_pid=0 next_prio=120

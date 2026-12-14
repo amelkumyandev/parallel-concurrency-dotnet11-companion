@@ -1,0 +1,13 @@
+L bpl890: app TID=2193, trace TID=6357, nice=+10
+H bph890: app TID=2194, trace TID=6358, nice=+0
+Selected kernel rows, time in trace seconds:
+150714.187977 CPU0 switch H(6358) p=120 S -> idle(0) p=120
+150714.188064 CPU0 switch idle(0) p=120 R -> L(6357) p=130
+150714.248073 CPU1 marker open-high
+150714.248083 CPU1 wake H(6358) p=120 target=CPU0
+150714.248086 CPU0 switch L(6357) p=130 R -> H(6358) p=120
+150714.252010 CPU0 switch H(6358) p=120 R -> L(6357) p=130
+150714.303008 CPU0 marker park
+150714.303014 CPU0 switch H(6358) p=120 S -> L(6357) p=130
+H wake-to-dispatch: 3 us
+The first H dispatch took the CPU from runnable L.

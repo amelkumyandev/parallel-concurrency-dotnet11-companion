@@ -1,0 +1,2 @@
+reused=True | stale CAS=True | final=C3
+reused=False | stale CAS=False | final=A2

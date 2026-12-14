@@ -1,0 +1,160 @@
+Loading core dump: <capture-root>\canonical\async-cycle\ready.dmp ...
+ThreadCount:      9
+UnstartedThread:  0
+BackgroundThread: 8
+PendingThread:    0
+DeadThread:       0
+Hosted Runtime:   no
+                                                                                                            Lock  
+ DBG   ID     OSID ThreadOBJ           State GC Mode     GC Alloc Context                  Domain           Count Apt Exception
+   6    1     a74c 00000296EEDA5A30    21200 Preemptive  00000296F34AF1A0:00000296F34B0FD0 00000296EEDB7DD0 -00001 MTA (Finalizer) 
+   0    2     99e4 00000296EEDED000  202a000 Preemptive  00000296F34A8060:00000296F34A9050 00000296EEDB7DD0 -00001 Ukn 
+   7    3     2dc4 00000296F09A0F30    2b200 Preemptive  0000000000000000:0000000000000000 00000296EEDB7DD0 -00001 MTA 
+   4    4     240c 00000296EEE36C30    20200 Preemptive  00000296F34A2178:00000296F34A2FF0 00000296EEDB7DD0 -00001 Ukn 
+   9    5     348c 00000296A60F0900  202b200 Preemptive  00000296F34A50B8:00000296F34A7030 00000296EEDB7DD0 -00001 MTA 
+  10    6     399c 00000296EEE25F50  102b200 Preemptive  00000296F34B1258:00000296F34B2FF0 00000296EEDB7DD0 -00001 MTA (Threadpool Worker) 
+  11    7     6cc4 00000296A6150050  302b200 Preemptive  00000296F34AB4D8:00000296F34AD090 00000296EEDB7DD0 -00001 MTA (Threadpool Worker) 
+  12    8     9a74 00000296A60F3500  102b200 Preemptive  00000296F34AE410:00000296F34AF0B0 00000296EEDB7DD0 -00001 MTA (Threadpool Worker) 
+  13    9     a1b4 00000296A6191320  102b200 Preemptive  00000296F34B3430:00000296F34B5010 00000296EEDB7DD0 -00001 MTA (Threadpool Worker) 
+Index         SyncBlock MonitorHeld Recursion Owning Thread Info          SyncBlock Owner
+-----------------------------
+Total           0
+CCW             0
+RCW             0
+ComClassFactory 0
+Free            0
+OS Thread Id: 0xa74c
+        Child SP               IP Call Site
+000000E8DB47FC80 00007ffa38fd6464 [DebuggerU2MCatchHandlerFrame: 000000e8db47fc80] 
+OS Thread Id: 0x99e4
+        Child SP               IP Call Site
+000000E8DAB7DC10 00007ffa38fd6a64 [InlinedCallFrame: 000000e8dab7dc10] 
+000000E8DAB7DC10 00007ff92f96d72e [InlinedCallFrame: 000000e8dab7dc10] 
+000000E8DAB7DBE0 00007FF92F96D72E System.Threading.Thread.SleepInternal(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Thread.Windows.cs @ 52]
+000000E8DAB7DCB0 00007FF92F96CE25 System.Threading.Thread.Sleep(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Thread.cs @ 374]
+000000E8DAB7DCE0 00007FF942E27BFB LabObservation.Record(System.String, System.Threading.Tasks.Task, Boolean, Boolean) [<repository>\src\chapters\runtime-internals\LabObservation.cs @ 62]
+000000E8DAB7DEA0 00007FF942E23D6B Program+<<Main>$>d__0.MoveNext() [<repository>\src\chapters\runtime-internals\Program.cs @ 31]
+000000E8DAB7E080 00007FF942E236D5 System.Runtime.CompilerServices.AsyncMethodBuilderCore.Start[[Program+<<Main>$>d__0, RuntimeInternals]](<<Main>$>d__0 ByRef) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices/AsyncMethodBuilderCore.cs @ 38]
+000000E8DAB7E0F0 00007FF942E2365C System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1[[System.Int32, System.Private.CoreLib]].Start[[Program+<<Main>$>d__0, RuntimeInternals]](<<Main>$>d__0 ByRef) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices/AsyncTaskMethodBuilderT.cs @ 35]
+000000E8DAB7E120 00007FF942E2360E Program.<Main>$(System.String[])
+000000E8DAB7E170 00007FF942E235A8 Program.<Main>(System.String[])
+000000E8DAB7E1A0 00007FF92F863DFD System.Environment.CallEntryPoint(IntPtr, System.String[]*, Int32*, Boolean, System.Exception*) [/_/src/runtime/src/coreclr/System.Private.CoreLib/src/System/Environment.CoreCLR.cs @ 155]
+OS Thread Id: 0x2dc4
+        Child SP               IP Call Site
+000000E8DB5FFE50 00007ffa38fd6a64 [DebuggerU2MCatchHandlerFrame: 000000e8db5ffe50] 
+OS Thread Id: 0x240c
+        Child SP               IP Call Site
+OS Thread Id: 0x348c
+        Child SP               IP Call Site
+000000E8DB8FF538 00007ffa38fd6f34 [InlinedCallFrame: 000000e8db8ff538] 
+000000E8DB8FF538 00007ff92f985e06 [InlinedCallFrame: 000000e8db8ff538] 
+000000E8DB8FF4F0 00007FF92F985E06 System.Threading.WaitHandle.WaitForMultipleObjectsIgnoringSyncContext(IntPtr*, Int32, Boolean, Int32, Boolean) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/WaitHandle.Windows.cs @ 72]
+000000E8DB8FF5E0 00007FF92F984CCC System.Threading.WaitHandle.WaitOneNoCheck(Int32, Boolean, System.Object, WaitHandleWaitSourceMap) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/WaitHandle.cs @ 182]
+000000E8DB8FF680 00007FF92F983117 System.Threading.TimerQueue.TimerThread() [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/TimerQueue.Portable.cs @ 93]
+000000E8DB8FF720 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000E8DB8FF940 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000e8db8ff940] 
+OS Thread Id: 0x399c
+        Child SP               IP Call Site
+000000E8DBA7F8E0 00007ffa38fda054 [InlinedCallFrame: 000000e8dba7f8e0] 
+000000E8DBA7F8E0 00007ff92f977021 [InlinedCallFrame: 000000e8dba7f8e0] 
+000000E8DBA7F8A0 00007FF92F977021 System.Threading.LowLevelThreadBlocker.TimedWait(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelThreadBlocker.cs @ 158]
+000000E8DBA7F990 00007FF92F98F791 System.Threading.LowLevelLifoSemaphore.Block(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 343]
+000000E8DBA7FA70 00007FF92F98F45C System.Threading.LowLevelLifoSemaphore.WaitAsWaiter(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 217]
+000000E8DBA7FB50 00007FF92F98E78A System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart() [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/PortableThreadPool.WorkerThread.cs @ 127]
+000000E8DBA7FC40 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000E8DBA7FE60 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000e8dba7fe60] 
+OS Thread Id: 0x6cc4
+        Child SP               IP Call Site
+000000E8DA73F7F8 00007ffa38fd6f34 [InlinedCallFrame: 000000e8da73f7f8] 
+000000E8DA73F7F8 00007ff92f985e06 [InlinedCallFrame: 000000e8da73f7f8] 
+000000E8DA73F7B0 00007FF92F985E06 System.Threading.WaitHandle.WaitForMultipleObjectsIgnoringSyncContext(IntPtr*, Int32, Boolean, Int32, Boolean) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/WaitHandle.Windows.cs @ 72]
+000000E8DA73F8A0 00007FF92F984CCC System.Threading.WaitHandle.WaitOneNoCheck(Int32, Boolean, System.Object, WaitHandleWaitSourceMap) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/WaitHandle.cs @ 182]
+000000E8DA73F940 00007FF92F98B8F1 System.Threading.PortableThreadPool+GateThread.GateThreadStart()
+000000E8DA73FA90 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000E8DA73FCB0 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000e8da73fcb0] 
+OS Thread Id: 0x9a74
+        Child SP               IP Call Site
+000000E8DBBFF6D0 00007ffa38fda054 [InlinedCallFrame: 000000e8dbbff6d0] 
+000000E8DBBFF6D0 00007ff92f977021 [InlinedCallFrame: 000000e8dbbff6d0] 
+000000E8DBBFF690 00007FF92F977021 System.Threading.LowLevelThreadBlocker.TimedWait(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelThreadBlocker.cs @ 158]
+000000E8DBBFF780 00007FF92F98F791 System.Threading.LowLevelLifoSemaphore.Block(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 343]
+000000E8DBBFF860 00007FF92F98F45C System.Threading.LowLevelLifoSemaphore.WaitAsWaiter(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 217]
+000000E8DBBFF940 00007FF92F98E78A System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart() [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/PortableThreadPool.WorkerThread.cs @ 127]
+000000E8DBBFFA30 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000E8DBBFFC50 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000e8dbbffc50] 
+OS Thread Id: 0xa1b4
+        Child SP               IP Call Site
+000000E8DBD7F7B0 00007ffa38fda054 [InlinedCallFrame: 000000e8dbd7f7b0] 
+000000E8DBD7F7B0 00007ff92f977021 [InlinedCallFrame: 000000e8dbd7f7b0] 
+000000E8DBD7F770 00007FF92F977021 System.Threading.LowLevelThreadBlocker.TimedWait(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelThreadBlocker.cs @ 158]
+000000E8DBD7F860 00007FF92F98F791 System.Threading.LowLevelLifoSemaphore.Block(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 343]
+000000E8DBD7F940 00007FF92F98F45C System.Threading.LowLevelLifoSemaphore.WaitAsWaiter(Int32) [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/LowLevelLifoSemaphore.cs @ 217]
+000000E8DBD7FA20 00007FF92F98E78A System.Threading.PortableThreadPool+WorkerThread.WorkerThreadStart() [/_/src/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/PortableThreadPool.WorkerThread.cs @ 127]
+000000E8DBD7FB10 00007FF92F96B7C2 System.Threading.Thread.StartCallback(System.Threading.Thread*)
+000000E8DBD7FD30 00007ff9a29e366f [DebuggerU2MCatchHandlerFrame: 000000e8dbd7fd30] 
+Warning: .NET 11+ uses runtime-async which changes how async state machines work.
+The dump async command doesn't fully support .NET 11+ async stacks. They may be incomplete or missing.
+STACK 1
+00000296f34a41a8 00007ff943003ad8 ( ) System.Threading.Tasks.Task
+                 Address               MT Type                                        Value Name
+        00000296f34a41d8 00007ff942dd7c98 System.Int32                                    0 m_taskId
+        0000000000000000 00007ff942e0c490 System.Delegate                              null m_action
+        0000000000000000 00007ff942d047b0 System.Object                                null m_stateObject
+        0000000000000000 00007ff943075da8 ...Threading.Tasks.TaskScheduler             null m_taskScheduler
+        00000296f34a41dc 00007ff942dd7c98 System.Int32                             33555520 m_stateFlags
+        00000296f34a4a88 00007ff942d047b0 System.Object                    00000296f34a4a88 m_continuationObject
+        0000000000000000 00007ff943078238 ...sks.Task+ContingentProperties             null m_contingentProperties
+  00000296f34a4a88 00007ff94305e588 ( ) System.Threading.Tasks.Task+CancellationPromise<System.Threading.Tasks.VoidTaskResult>
+                   Address               MT Type                                        Value Name
+          00000296f34a4ab8 00007ff942dd7c98 System.Int32                                    0 m_taskId
+          0000000000000000 00007ff942e0c490 System.Delegate                              null m_action
+          0000000000000000 00007ff942d047b0 System.Object                                null m_stateObject
+          0000000000000000 00007ff943075da8 ...Threading.Tasks.TaskScheduler             null m_taskScheduler
+          00000296f34a4abc 00007ff942dd7c98 System.Int32                             33555456 m_stateFlags
+          00000296f34a4b40 00007ff942d047b0 System.Object                    00000296f34a4b40 m_continuationObject
+          0000000000000000 00007ff943078238 ...sks.Task+ContingentProperties             null m_contingentProperties
+          00000296f34a4ac0 00007ff943021378 ...hreading.Tasks.VoidTaskResult 00000296f34a4ac0 m_result
+          00000296f34a41a8 00007ff943003ad8 System.Threading.Tasks.Task      00000296f34a41a8 _task
+          00000296f34a4ad8 00007ff94305b688 ...CancellationTokenRegistration 00000296f34a4ad8 _registration
+          0000000000000000 00007ff9430540d0 System.Threading.ITimer                      null _timer
+    00000296f34a4b40 00007ff943071a98 (0) ProgressExamples+<FinishAfterAsync>d__4
+                     Address               MT Type                                        Value Name
+            00000296f34a4b90 00007ff942dd7c98 System.Int32                                    0 <>1__state
+            00000296f34a4b98 00007ff943052af8 ...rvices.AsyncTaskMethodBuilder 00000296f34a4ba0 <>t__builder
+            00000296f34a41a8 00007ff943003ad8 System.Threading.Tasks.Task      00000296f34a41a8 dependency
+            00000296f34a4ba0 00007ff9430210a0 ...m.Threading.CancellationToken 00000296f34a4ba8 stop
+            00000296f34a41e8 00007ff94300e148 ...ng.Tasks.TaskCompletionSource 00000296f34a41e8 done
+            00000296f34a4ba8 00007ff943007f18 ....CompilerServices.TaskAwaiter 00000296f34a4bb0 <>u__1
+
+STACK 2
+00000296f34a4200 00007ff943003ad8 ( ) System.Threading.Tasks.Task
+                 Address               MT Type                                        Value Name
+        00000296f34a4230 00007ff942dd7c98 System.Int32                                    0 m_taskId
+        0000000000000000 00007ff942e0c490 System.Delegate                              null m_action
+        0000000000000000 00007ff942d047b0 System.Object                                null m_stateObject
+        0000000000000000 00007ff943075da8 ...Threading.Tasks.TaskScheduler             null m_taskScheduler
+        00000296f34a4234 00007ff942dd7c98 System.Int32                             33555520 m_stateFlags
+        00000296f34a4240 00007ff942d047b0 System.Object                    00000296f34a4240 m_continuationObject
+        0000000000000000 00007ff943078238 ...sks.Task+ContingentProperties             null m_contingentProperties
+  00000296f34a4240 00007ff94305e588 ( ) System.Threading.Tasks.Task+CancellationPromise<System.Threading.Tasks.VoidTaskResult>
+                   Address               MT Type                                        Value Name
+          00000296f34a4270 00007ff942dd7c98 System.Int32                                    0 m_taskId
+          0000000000000000 00007ff942e0c490 System.Delegate                              null m_action
+          0000000000000000 00007ff942d047b0 System.Object                                null m_stateObject
+          0000000000000000 00007ff943075da8 ...Threading.Tasks.TaskScheduler             null m_taskScheduler
+          00000296f34a4274 00007ff942dd7c98 System.Int32                             33555456 m_stateFlags
+          00000296f34a49f0 00007ff942d047b0 System.Object                    00000296f34a49f0 m_continuationObject
+          0000000000000000 00007ff943078238 ...sks.Task+ContingentProperties             null m_contingentProperties
+          00000296f34a4278 00007ff943021378 ...hreading.Tasks.VoidTaskResult 00000296f34a4278 m_result
+          00000296f34a4200 00007ff943003ad8 System.Threading.Tasks.Task      00000296f34a4200 _task
+          00000296f34a4290 00007ff94305b688 ...CancellationTokenRegistration 00000296f34a4290 _registration
+          0000000000000000 00007ff9430540d0 System.Threading.ITimer                      null _timer
+    00000296f34a49f0 00007ff943071a98 (0) ProgressExamples+<FinishAfterAsync>d__4
+                     Address               MT Type                                        Value Name
+            00000296f34a4a40 00007ff942dd7c98 System.Int32                                    0 <>1__state
+            00000296f34a4a48 00007ff943052af8 ...rvices.AsyncTaskMethodBuilder 00000296f34a4a50 <>t__builder
+            00000296f34a4200 00007ff943003ad8 System.Threading.Tasks.Task      00000296f34a4200 dependency
+            00000296f34a4a50 00007ff9430210a0 ...m.Threading.CancellationToken 00000296f34a4a58 stop
+            00000296f34a4190 00007ff94300e148 ...ng.Tasks.TaskCompletionSource 00000296f34a4190 done
+            00000296f34a4a58 00007ff943007f18 ....CompilerServices.TaskAwaiter 00000296f34a4a60 <>u__1
+

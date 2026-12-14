@@ -1,0 +1,115 @@
+Microsoft.AspNetCore.App 11.0.1 [/tmp/dotnet/shared/Microsoft.AspNetCore.App]
+Microsoft.NETCore.App 11.0.1 [/tmp/dotnet/shared/Microsoft.NETCore.App]
+Ubuntu 24.04.5 LTS | X64 | .NET 11.0.1
+  prior commit=False, retry applied=True, committed IDs=1
+  prior commit=True, retry applied=False, committed IDs=1
+Chapter 01 passed
+  W=15, S=4, full=3, partial=2, T4=5; pipeline period 5 -> 7
+Chapter 02 passed
+  analytical means 2 and 4, simulated 1.980 and 3.964 time units
+Chapter 03 passed
+  signal -> managed resumption 0.187 ms
+  Linux thread schedstat (cumulative): 1119007 0 3
+Chapter 04 passed
+  64-byte model, same-line 14.00 ms, separate 11.00 ms; both counted 500000
+Chapter 05 passed
+  initialization before release=False, acquiring reader observed=0
+  initialization before release=True, acquiring reader observed=42
+Chapter 06 passed
+  parent before=1, shared mutation=2, replacement child=90, context notifications=10
+Chapter 07 passed
+  cpu: workers/pending 15/0 15/0 15/0 15/0 15/0, ready max 37.9 ms, CPU 475 ms, reasons 1
+  task: workers/pending 19/0 19/0 19/0 19/0 19/0, ready max 28.2 ms, CPU 67 ms, reasons 8
+  event: workers/pending 16/2 16/2 16/2 16/2 16/2, ready max 373.5 ms, CPU 97 ms, reasons 1
+Chapter 08 passed
+  pending receive -> observer canceled -> I/O still pending -> byte 42 -> EOF
+Chapter 09 passed
+  owner reacquired -> contender denied -> owner releasing -> contender entered
+Chapter 10 passed
+  first pulse required a second wait; barrier completed two distinct generations
+Chapter 11 passed
+  same two-actor cycle, zero completions without outside release, three with it
+Chapter 12 passed
+  inline removed queued child, runs=1; await observed ArgumentException, joined faults=2
+Chapter 13 passed
+  pending registration -> 17 -> reset -> old token rejected -> 25
+Chapter 14 passed
+  disposal waited for callback; late registration ran synchronously; fake-clock budget 70 -> 20 -> 0
+Chapter 15 passed
+  fixed/dynamic simulated finish 36/18 ticks; ordered PLINQ kept all 12 slots
+Chapter 16 passed
+  4 blocks, tree offsets agree with every sequential prefix, total 36
+Chapter 17 passed
+  conditional=False, late eviction removed replacement=True
+  conditional=True, late eviction removed replacement=False
+Chapter 18 passed
+  dictionary changed tables under paused writer (257 keys); bag last item had one winner; range pop=3
+Chapter 19 passed
+  final permit: 1 commit, 1 zero-read rejection; another schedule: 6 commits while one actor lost 6 times
+Chapter 20 passed
+  stack drained two distinct pushes; two-load scan returned (0,1) outside (0,0)->(1,0)->(1,1)
+Chapter 21 passed
+  late hazard publication rejected by validation; modeled retired set held by hazard/epoch 1/3
+Chapter 22 passed
+  Wait: TryWrite(2)=False, read=1, discarded=[]
+  DropNewest: TryWrite(2)=True, read=2, discarded=[1]
+  DropOldest: TryWrite(2)=True, read=2, discarded=[1]
+  DropWrite: TryWrite(2)=True, read=1, discarded=[2]
+  canceled oldest pending writer, drained 1 and 3, then reader completed
+Chapter 23 passed
+  withheld consumption kept first flush pending; bounded 12-byte owned frame let flush and reconstruction finish
+Chapter 24 passed
+  held=4, backing bytes=262144, allocated delta=262656, heap estimate=765664, working set=43724800
+  held=32, backing bytes=2097152, allocated delta=1836264, heap estimate=2644000, working set=44134400
+Chapter 25 passed
+  bytes=32780, lanes=8, sum=12291, scalar/SIMD 1.750/0.254 ms
+  bytes=8388620, lanes=8, sum=3145731, scalar/SIMD 2.160/0.858 ms
+  bytes=33554444, lanes=8, sum=12582915, scalar/SIMD 9.366/3.346 ms
+Chapter 26 passed
+  explored 6 schedules, 4 lost an update; witness AR BR AW BW
+Chapter 27 passed
+  delayed commit: broken=True, accepted after stop=True
+  delayed commit: broken=False, accepted after stop=False
+  a pending enqueue of 7 can explain dequeue(7); it cannot explain dequeue(8)
+Chapter 28 passed
+  block,first,scalar_ms,vector_ms
+  1,scalar,1.0658,0.3234
+  2,scalar,1.1355,0.3062
+  3,scalar,1.0485,0.3767
+  4,vector,1.1509,0.3090
+  5,vector,1.0280,0.2990
+  6,scalar,1.3558,0.2656
+  7,scalar,0.9943,0.2526
+  8,vector,1.1448,0.4894
+  9,vector,1.0223,0.3113
+  10,vector,1.0005,0.2968
+  11,vector,2.2075,0.3095
+  12,vector,3.8188,0.7189
+  exploratory paired-block bootstrap interval [0.7399, 1.5198] ms for scalar minus vector
+Chapter 29 passed
+  blocking=True: handler-start@3.00 active(q=1,done=0)@4.49
+  blocking=False: handler-start@0.82 completion-dispatched@7.39 active(q=0,done=0)@8.57
+Chapter 30 passed
+  CPU marker ran, retry found no permit, releasing downstream restored both permits
+Chapter 31 passed
+  update period=1, target moves=58, max waiting=6, useful=314, cold rejected reserved/shared=0/20
+  update period=5, target moves=12, max waiting=10, useful=285, cold rejected reserved/shared=0/20
+Chapter 32 passed
+  abrupt pre-commit stop: 0 effects; lost ACK + two retry processes: 1 effect; relay sent twice, inbox applied once; token 4 rejected
+Chapter 33 passed
+  waiting admission rejected at close; sink fault released 1024 bytes; matched active channel/ring delivered 64 equal IDs
+Chapter 34 passed
+  two complete versions sum to 10, mixed read sums to 20; after observer left, attempt retained its permit until joined
+Chapter 35 passed
+  model 2*x, CPU app-workers=1, provider-intra=1, 4 values verified, elapsed=47.31 ms
+  model 2*x, CPU app-workers=2, provider-intra=1, 4 values verified, elapsed=0.46 ms
+  model 2*x, CPU app-workers=1, provider-intra=2, 4 values verified, elapsed=0.88 ms
+  model 2*x, CPU app-workers=2, provider-intra=2, 4 values verified, elapsed=0.23 ms
+  batches: full 3, timed 1; expired observer left storage owned until the CPU provider returned 42
+Chapter 36 passed
+  cold guarantee chooses reserved admission; if hot-only goodput must be 2, shared chooses 2 over reserved 1
+Chapter 37 passed
+  identity oracle accepted 257 values and rejected a permutation that preserved the aggregate
+Chapter 38 passed
+  root exited while stdout EOF was pending; descendant finished, then EOF
+Chapter 39 passed

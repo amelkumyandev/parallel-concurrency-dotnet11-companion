@@ -1,0 +1,2 @@
+lazy=False | factories=2 | loads=2 | keys=1 | equal=True
+lazy=True | factories=2 | loads=1 | keys=1 | equal=True

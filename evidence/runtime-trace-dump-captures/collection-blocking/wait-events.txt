@@ -1,0 +1,41 @@
+    8.254 ms  0x3DC4  Step name="scenario.begin"
+   27.119 ms  0x9438  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CA74B0 ClrInstanceID=0
+   27.250 ms  0x1C74  Step name="collection.producer.holds-gate"
+   27.407 ms  0x1C74  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x1F6F6CA53C0 ClrInstanceID=0
+   27.473 ms  0x1C74  WaitHandleWait/Stop ClrInstanceID=0
+   27.481 ms  0x4998  Step name="collection.consumer.waits-gate"
+   27.487 ms  0x1C74  Step name="collection.producer.waits-slot"
+   27.582 ms  0x4998  Contention/Start ContentionFlags=Managed ClrInstanceID=0 LockID=0x330 AssociatedObjectID=0x1F6F6CA94D8 LockOwnerThreadID=5
+   27.594 ms  0x4998  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CA9500 ClrInstanceID=0
+   27.918 ms  0x1C74  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x1F6F6C98E98 ClrInstanceID=0
+   28.226 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+   30.178 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+   30.187 ms  0x3DC4  Step name="before-fix.ready"
+   30.253 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+   30.498 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+   30.505 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  290.800 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+  290.887 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  290.943 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+  290.951 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  530.433 ms  0x9438  WaitHandleWait/Stop ClrInstanceID=0
+  530.447 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+  530.497 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  530.509 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+  530.515 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  530.637 ms  0x9438  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CA74B0 ClrInstanceID=0
+  537.789 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+  537.856 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  537.885 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+  537.911 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  631.063 ms  0x3DC4  Step name="observer.release"
+  631.281 ms  0x1C74  WaitHandleWait/Stop ClrInstanceID=0
+  631.318 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+  631.347 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  631.414 ms  0x3DC4  WaitHandleWait/Start WaitSource=MonitorWait AssociatedObjectID=0x1F6F6CB5990 ClrInstanceID=0
+  633.404 ms  0x4998  WaitHandleWait/Stop ClrInstanceID=0
+  633.419 ms  0x4998  Contention/Stop ContentionFlags=Managed ClrInstanceID=0 DurationNs=605823100
+  634.135 ms  0x8494  WaitHandleWait/Stop ClrInstanceID=0
+  634.155 ms  0x8494  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x1F6F6CAF728 ClrInstanceID=0
+  635.840 ms  0x3DC4  WaitHandleWait/Stop ClrInstanceID=0
+  635.869 ms  0x3DC4  Step name="scenario.checked"

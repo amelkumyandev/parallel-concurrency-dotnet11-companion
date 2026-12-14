@@ -1,0 +1,2 @@
+Await yielded the worker, and queued completion resumed the handler.
+READY pid=7000 mode=pool-await the operation completed and its result checks passed

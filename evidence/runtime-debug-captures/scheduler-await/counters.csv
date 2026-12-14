@@ -1,0 +1,18 @@
+Timestamp,Provider,Counter Name,Counter Type,Mean/Increment
+12/12/2026 16:10:04,System.Runtime,dotnet.thread_pool.thread.count ({thread}),Metric,3
+12/12/2026 16:10:04,System.Runtime,dotnet.thread_pool.queue.length ({work_item}),Metric,0
+12/12/2026 16:10:05,System.Runtime,dotnet.thread_pool.thread.count ({thread}),Metric,3
+12/12/2026 16:10:05,System.Runtime,dotnet.thread_pool.queue.length ({work_item}),Metric,0
+12/12/2026 16:10:05,System.Runtime,dotnet.thread_pool.work_item.count ({work_item} / 1 sec),Rate,7
+12/12/2026 16:10:06,System.Runtime,dotnet.thread_pool.thread.count ({thread}),Metric,3
+12/12/2026 16:10:06,System.Runtime,dotnet.thread_pool.queue.length ({work_item}),Metric,0
+12/12/2026 16:10:06,System.Runtime,dotnet.thread_pool.work_item.count ({work_item} / 1 sec),Rate,7
+12/12/2026 16:10:07,System.Runtime,dotnet.thread_pool.thread.count ({thread}),Metric,3
+12/12/2026 16:10:07,System.Runtime,dotnet.thread_pool.queue.length ({work_item}),Metric,0
+12/12/2026 16:10:07,System.Runtime,dotnet.thread_pool.work_item.count ({work_item} / 1 sec),Rate,6
+12/12/2026 16:10:08,System.Runtime,dotnet.thread_pool.thread.count ({thread}),Metric,3
+12/12/2026 16:10:08,System.Runtime,dotnet.thread_pool.queue.length ({work_item}),Metric,0
+12/12/2026 16:10:08,System.Runtime,dotnet.thread_pool.work_item.count ({work_item} / 1 sec),Rate,7
+12/12/2026 16:10:09,System.Runtime,dotnet.thread_pool.thread.count ({thread}),Metric,3
+12/12/2026 16:10:09,System.Runtime,dotnet.thread_pool.queue.length ({work_item}),Metric,0
+12/12/2026 16:10:09,System.Runtime,dotnet.thread_pool.work_item.count ({work_item} / 1 sec),Rate,7

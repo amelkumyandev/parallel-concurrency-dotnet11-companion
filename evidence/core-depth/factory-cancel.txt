@@ -1,0 +1,10 @@
+pre-canceled submission: token=True; task=WaitingToRun; queue=1
+after dispatch: task=Canceled; delegate runs=0; TryDequeue calls=0
+queued case before signal: task=WaitingToRun; queue=1
+cancel while queued: token=True; task=WaitingToRun; queue=1
+after dispatch: task=Canceled; delegate runs=0; TryDequeue calls=0
+new Task control: task=Canceled; queue=0; TryDequeue calls=1; runs=0
+after entry (checkpoint throws): token=True; task=Running; gate closed
+after gate (same token thrown): task=Canceled; token matched=True
+after entry (returns normally): token=True; task=Running; gate closed
+after gate (normal return): task=RanToCompletion

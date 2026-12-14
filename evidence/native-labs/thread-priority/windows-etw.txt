@@ -1,0 +1,5 @@
+2.608135431 s cpu=5 CSwitch old=10364 p=12 state=Wait reason=UserRequest -> new=0 p=0
+2.634786398 s cpu=1 ReadyThread target=10364
+2.634790130 s cpu=1 CSwitch old=4536 p=8 state=Ready reason=32 -> new=10364 p=12
+2.635603262 s cpu=1 CSwitch old=10364 p=12 state=Wait reason=UserRequest -> new=6624 p=8
+matching rows=4; ETL reported events lost=0

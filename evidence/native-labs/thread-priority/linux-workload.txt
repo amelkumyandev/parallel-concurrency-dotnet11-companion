@@ -1,0 +1,2 @@
+SCHED_OTHER; worker CPU 0; controller CPU 1; L TID 2193 nice +10; H TID 2194 nice 0
+Saved the filtered kernel trace.

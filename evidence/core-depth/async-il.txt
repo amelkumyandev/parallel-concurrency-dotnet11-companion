@@ -1,0 +1,97 @@
+Starter: Program::TransformAsync
+IL_0000: ldloca.s 0
+IL_0002: call AsyncTaskMethodBuilder`1::Create
+IL_0007: stfld <TransformAsync>d__4::<>t__builder
+IL_000C: ldloca.s 0
+IL_000E: ldarg.0
+IL_000F: stfld <TransformAsync>d__4::gate
+IL_0014: ldloca.s 0
+IL_0016: ldarg.1
+IL_0017: stfld <TransformAsync>d__4::seed
+IL_001C: ldloca.s 0
+IL_001E: ldc.i4.m1
+IL_001F: stfld <TransformAsync>d__4::<>1__state
+IL_0024: ldloca.s 0
+IL_0026: ldflda <TransformAsync>d__4::<>t__builder
+IL_002B: ldloca.s 0
+IL_002D: call AsyncTaskMethodBuilder`1::Start
+IL_0032: ldloca.s 0
+IL_0034: ldflda <TransformAsync>d__4::<>t__builder
+IL_0039: call AsyncTaskMethodBuilder`1::get_Task
+IL_003E: ret
+
+State machine: <TransformAsync>d__4::MoveNext
+IL_0000: ldarg.0
+IL_0001: ldfld <TransformAsync>d__4::<>1__state
+IL_0006: stloc.0
+IL_0007: ldloc.0
+IL_0008: brfalse.s IL_0057
+IL_000A: ldarg.0
+IL_000B: ldarg.0
+IL_000C: ldfld <TransformAsync>d__4::seed
+IL_0011: ldc.i4.2
+IL_0012: mul.ovf
+IL_0013: stfld <TransformAsync>d__4::<carry>5__2
+IL_0018: ldarg.0
+IL_0019: ldfld <TransformAsync>d__4::gate
+IL_001E: ldc.i4.0
+IL_001F: callvirt Task`1::ConfigureAwait
+IL_0024: stloc.s 4
+IL_0026: ldloca.s 4
+IL_0028: call ConfiguredTaskAwaitable`1::GetAwaiter
+IL_002D: stloc.3
+IL_002E: ldloca.s 3
+IL_0030: call ConfiguredTaskAwaiter::get_IsCompleted
+IL_0035: brtrue.s IL_0073
+IL_0037: ldarg.0
+IL_0038: ldc.i4.0
+IL_0039: dup
+IL_003A: stloc.0
+IL_003B: stfld <TransformAsync>d__4::<>1__state
+IL_0040: ldarg.0
+IL_0041: ldloc.3
+IL_0042: stfld <TransformAsync>d__4::<>u__1
+IL_0047: ldarg.0
+IL_0048: ldflda <TransformAsync>d__4::<>t__builder
+IL_004D: ldloca.s 3
+IL_004F: ldarg.0
+IL_0050: call AsyncTaskMethodBuilder`1::AwaitUnsafeOnCompleted
+IL_0055: leave.s IL_00B3
+IL_0057: ldarg.0
+IL_0058: ldfld <TransformAsync>d__4::<>u__1
+IL_005D: stloc.3
+IL_005E: ldarg.0
+IL_005F: ldflda <TransformAsync>d__4::<>u__1
+IL_0064: initobj ConfiguredTaskAwaiter
+IL_006A: ldarg.0
+IL_006B: ldc.i4.m1
+IL_006C: dup
+IL_006D: stloc.0
+IL_006E: stfld <TransformAsync>d__4::<>1__state
+IL_0073: ldloca.s 3
+IL_0075: call ConfiguredTaskAwaiter::GetResult
+IL_007A: stloc.2
+IL_007B: ldarg.0
+IL_007C: ldfld <TransformAsync>d__4::<carry>5__2
+IL_0081: ldloc.2
+IL_0082: add.ovf
+IL_0083: stloc.1
+IL_0084: leave.s IL_009F
+IL_0086: stloc.s 5
+IL_0088: ldarg.0
+IL_0089: ldc.i4.s -2
+IL_008B: stfld <TransformAsync>d__4::<>1__state
+IL_0090: ldarg.0
+IL_0091: ldflda <TransformAsync>d__4::<>t__builder
+IL_0096: ldloc.s 5
+IL_0098: call AsyncTaskMethodBuilder`1::SetException
+IL_009D: leave.s IL_00B3
+IL_009F: ldarg.0
+IL_00A0: ldc.i4.s -2
+IL_00A2: stfld <TransformAsync>d__4::<>1__state
+IL_00A7: ldarg.0
+IL_00A8: ldflda <TransformAsync>d__4::<>t__builder
+IL_00AD: ldloc.1
+IL_00AE: call AsyncTaskMethodBuilder`1::SetResult
+IL_00B3: ret
+EH IL_0007..IL_0086 catch System.Exception IL_0086..IL_009F

@@ -1,0 +1,4 @@
+Async-only cycle: unrelated pool work finished, but both dependent operations stayed pending.
+READY pid=26908 mode=async-cycle A waits for B, B waits for A, and an unrelated pool probe completed
+An explicit terminal signal broke the cycle.
+Unrelated ThreadPool probe callbacks completed: 29

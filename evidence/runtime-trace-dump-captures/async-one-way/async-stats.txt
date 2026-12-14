@@ -1,0 +1,4 @@
+Loading core dump: <capture-root>\canonical\async-one-way\ready.dmp ...
+Warning: .NET 11+ uses runtime-async which changes how async state machines work.
+The dump async command doesn't fully support .NET 11+ async stacks. They may be incomplete or missing.
+MT               Count    Type

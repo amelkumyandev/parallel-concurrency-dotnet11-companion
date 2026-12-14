@@ -1,0 +1,33 @@
+    3.402 ms  0x6F1C  Step name="scenario.begin"
+   30.804 ms  0x6F1C  Step name="collection.consumer.freed-slot"
+   30.805 ms  0x1304  Step name="collection.producer.adds-outside-gate"
+   31.239 ms  0xA578  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0A74B0 ClrInstanceID=0
+   33.031 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+   33.050 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+   33.058 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+   33.227 ms  0x6F1C  Step name="collection.add.verified"
+   35.686 ms  0x6F1C  Step name="after-fix.ready"
+   35.699 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+   35.814 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+   35.968 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+   35.978 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  285.217 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+  285.321 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  285.420 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+  285.455 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  378.390 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+  378.487 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  378.667 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+  378.704 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  742.294 ms  0xA578  WaitHandleWait/Stop ClrInstanceID=0
+  742.298 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+  742.398 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  742.471 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+  742.505 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  742.877 ms  0xA578  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0A74B0 ClrInstanceID=0
+  799.817 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+  799.888 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  799.947 ms  0x8ABC  WaitHandleWait/Stop ClrInstanceID=0
+  799.992 ms  0x8ABC  WaitHandleWait/Start WaitSource=Unknown AssociatedObjectID=0x295CF0AF590 ClrInstanceID=0
+  847.497 ms  0x6F1C  Step name="observer.release"
+  847.761 ms  0x6F1C  Step name="scenario.checked"

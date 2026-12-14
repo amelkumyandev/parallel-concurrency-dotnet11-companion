@@ -1,0 +1,8 @@
+Process=devenv.exe PID=9104 TID=10364
+Previous switch-out=6.515773278 s
+Ready=11.857579113 s
+Switch-in=11.857614568 s CPU=4
+Wait=5.341805835 s
+Ready delay=35.455 us
+Readying thread=5584 (System)
+Ready in DPC=False

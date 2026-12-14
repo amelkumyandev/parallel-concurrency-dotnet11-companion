@@ -1,0 +1,24 @@
+Loading core dump: <capture-root>\canonical\collection-blocking\ready.dmp ...
+Name:        System.Threading.Lock
+MethodTable: 00007ff942fcca20
+Size:        40(0x28) bytes
+File:        <dotnet-sdk>\shared\Microsoft.NETCore.App\11.0.1\System.Private.CoreLib.dll
+Fields:
+              MT    Field   Offset                 Type   VT     Attr            Value Name
+00007ff942df7c98 04000cc5       10         System.Int32  Yes instance                5 _owningThreadId
+00007ff942e182f8 04000cc6       14        System.UInt32  Yes instance              129 _state
+00007ff942e182f8 04000cc7       18        System.UInt32  Yes instance                0 _recursionCount
+00007ff942e136e8 04000cc8       1c         System.Int16  Yes instance               21 _spinCount
+00007ff942e15cd0 04000cc9       1e        System.UInt16  Yes instance            51031 _waiterStartTimeMs
+00007ff942d247b0 04000cca        8        System.Object   No instance 000001f6f6ca9500 _waitEventOrCondition
+00007ff942df7c98 04000cc0       10         System.Int32  Yes   static                3 s_staticsInitializationStage
+00007ff942df36d0 04000cc1       18       System.Boolean  Yes   static                0 s_isSingleProcessor
+00007ff942e136e8 04000cc2       14         System.Int16  Yes   static               22 s_maxSpinCount
+00007ff942e136e8 04000cc3       16         System.Int16  Yes   static             -100 s_minSpinCountForAdaptiveSpin
+00007ff942e1a930 04000cc4        8         System.Int64  Yes   static                1 s_contentionCount
+Name:        System.Object
+MethodTable: 00007ff942d247b0
+Size:        24(0x18) bytes
+File:        <dotnet-sdk>\shared\Microsoft.NETCore.App\11.0.1\System.Private.CoreLib.dll
+Fields:
+None
